@@ -1,20 +1,10 @@
 'use client';
 
-import { ArrowUpRight } from 'lucide-react';
-import { FiLinkedin, FiTwitter, FiInstagram, FiGithub } from 'react-icons/fi';
-
 const footerLinks = {
   Company: ['About Us', 'Sustainable Mission', 'Export Gateway'],
   Products: ['Coconut Shell Charcoal', 'Hardwood Charcoal', 'Custom Shapes', 'OEM Services'],
   Export_Info: ['Logistics', 'Quality Standards', 'HS Code 4402', 'Incoterms'],
 };
-
-const socials = [
-  { icon: FiLinkedin, href: '#', label: 'LinkedIn' },
-  { icon: FiTwitter, href: '#', label: 'Twitter' },
-  { icon: FiInstagram, href: '#', label: 'Instagram' },
-  { icon: FiGithub, href: '#', label: 'GitHub' },
-];
 
 export default function Footer() {
   return (
@@ -34,21 +24,9 @@ export default function Footer() {
                 PT Karya Utara Bersama
               </span>
             </div>
-            <p className="text-[14px] text-gray-400 leading-[1.7] mb-7 max-w-[260px]">
+            <p className="text-[14px] text-gray-400 leading-[1.7] max-w-[260px]">
               Produsen dan eksportir briket arang batok kelapa dan arang kayu keras kualitas premium skala internasional.
             </p>
-            <div className="flex gap-2.5">
-              {socials.map(({ icon: Icon, href, label }) => (
-                <a
-                  key={label}
-                  href={href}
-                  aria-label={label}
-                  className="w-[38px] h-[38px] rounded bg-[#1a1a1a] border border-[#333333] flex items-center justify-center text-gray-400 no-underline transition-all duration-300 hover:bg-primary hover:border-primary hover:text-white"
-                >
-                  <Icon size={15} />
-                </a>
-              ))}
-            </div>
           </div>
 
           {/* Link columns */}

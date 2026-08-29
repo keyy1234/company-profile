@@ -10,6 +10,7 @@ const navLinks = [
   { label: 'PRODUCTS', href: '#products' },
   { label: 'ADVANTAGES', href: '#advantages' },
   { label: 'TEAM', href: '#team' },
+  { label: 'CONTACT', href: '#contact' },
 ];
 
 export default function Navbar() {

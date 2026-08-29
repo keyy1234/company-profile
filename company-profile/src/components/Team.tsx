@@ -1,26 +1,25 @@
 'use client';
 
-import { FiLinkedin, FiTwitter, FiGithub } from 'react-icons/fi';
 import { motion } from 'framer-motion';
 
 const team = [
   {
-    name: '[Nama Direktur Utama]',
-    role: 'Direktur Utama (CEO)',
-    bio: 'Berpengalaman lebih dari 10 tahun dalam industri ekspor dan manajemen rantai pasok global.',
-    initials: 'DU',
+    name: '[Name]',
+    role: 'Chief Executive Officer (CEO)',
+    bio: 'Over 15 years of operational and strategic management experience leading international trade and commodity export operations across Asia and Europe.',
+    initials: 'CE',
   },
   {
-    name: '[Nama Direktur Operasional]',
-    role: 'Direktur Operasional (COO)',
-    bio: 'Memastikan standar kualitas tertinggi dari tahap produksi hingga logistik dan pengiriman.',
-    initials: 'DO',
+    name: '[Name]',
+    role: 'Chief Operating Officer (COO)',
+    bio: 'Expert in managing maritime logistics, raw material sourcing networks, and industrial quality control systems across archipelago trade routes.',
+    initials: 'CO',
   },
   {
-    name: '[Nama Direktur Pemasaran]',
-    role: 'Direktur Pemasaran (CMO)',
-    bio: 'Membangun kemitraan strategis dengan klien B2B internasional dan memperluas pangsa pasar global.',
-    initials: 'DP',
+    name: '[Name]',
+    role: 'Chief Commercial Officer (CCO)',
+    bio: 'Specializes in international B2B marketing, market expansion strategy, and establishing global distribution partnerships in the Middle East, Europe, and Americas.',
+    initials: 'CC',
   },
 ];
 
@@ -41,10 +40,10 @@ export default function Team() {
           </span>
           <div className="w-16 h-1 bg-primary mx-auto mb-6" />
           <h2 className="text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight tracking-tight text-secondary font-jakarta mb-5">
-            Jajaran Direksi Kami
+            Our Board of Directors
           </h2>
           <p className="text-lg leading-relaxed text-[#555555] max-w-[540px] mx-auto">
-            Dipimpin oleh tim yang berpengalaman dalam perdagangan internasional dan manufaktur skala besar.
+            Led by an experienced team in international trade and large-scale manufacturing.
           </p>
         </motion.div>
 
@@ -74,20 +73,9 @@ export default function Team() {
               <p className="text-[12px] font-bold text-primary mb-4 uppercase tracking-[0.1em]">
                 {member.role}
               </p>
-              <p className="text-[14px] text-[#555555] leading-[1.6] mb-8">
+              <p className="text-[14px] text-[#555555] leading-[1.6]">
                 {member.bio}
               </p>
-              <div className="flex justify-center gap-3">
-                {[FiLinkedin, FiTwitter, FiGithub].map((Icon, i) => (
-                  <a 
-                    key={i} 
-                    href="#" 
-                    className="w-10 h-10 rounded bg-light-gray border border-border-line flex items-center justify-center text-[#555555] no-underline transition-all duration-300 hover:bg-primary hover:border-primary hover:text-white"
-                  >
-                    <Icon size={16} />
-                  </a>
-                ))}
-              </div>
             </motion.div>
           ))}
         </motion.div>

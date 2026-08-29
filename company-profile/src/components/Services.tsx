@@ -19,13 +19,13 @@ const services = [
   {
     icon: Box,
     title: 'Custom Shapes',
-    desc: 'Variasi bentuk geometri fleksibel yang disesuaikan dengan preferensi pasar tujuan.',
-    features: ['Cube (Kubus)', 'Hexagonal (Segi Enam)', 'Finger (Silinder/Jari)', 'Custom Dimensions'],
+    desc: 'Flexible geometric shapes available based on target market preferences.',
+    features: ['Cube', 'Hexagonal', 'Finger (Cylindrical)', 'Custom Dimensions'],
   },
   {
     icon: Package,
     title: 'OEM & Packaging',
-    desc: 'Layanan Private Labeling komprehensif dengan berbagai opsi kemasan berstandar ekspor.',
+    desc: 'Comprehensive private labeling services with flexible packaging options.',
     features: ['1kg, 2kg, 5kg Retail Box', '10kg Bulk Packaging', 'Custom Brand Design'],
   },
 ];
@@ -52,7 +52,7 @@ export default function Services() {
             Export-Grade Charcoal
           </h2>
           <p className="text-lg leading-relaxed text-[#555555] max-w-[560px] mx-auto">
-            Menawarkan briket arang batok kelapa dan arang kayu keras kualitas ekspor dengan keunggulan sensorik dan efisiensi panas tinggi.
+            Offering export-quality coconut shell charcoal briquettes and hardwood charcoal with sensory advantages and high thermal efficiency.
           </p>
         </motion.div>
 
@@ -65,8 +65,8 @@ export default function Services() {
           className="mb-20 bg-white rounded-lg shadow-[0_4px_24px_rgba(0,0,0,0.03)] border border-border-line border-t-4 border-t-primary overflow-hidden"
         >
           <div className="p-6 md:p-10 text-center border-b border-border-line bg-white">
-            <h3 className="text-2xl md:text-3xl font-extrabold text-secondary font-jakarta mb-3">Spesifikasi Teknis Produk</h3>
-            <p className="text-[#555555] text-sm md:text-base max-w-[600px] mx-auto">Berikut adalah rincian spesifikasi teknis dan parameter mutu produk export-grade kami.</p>
+            <h3 className="text-2xl md:text-3xl font-extrabold text-secondary font-jakarta mb-3">Standard Technical Specifications</h3>
+            <p className="text-[#555555] text-sm md:text-base max-w-[600px] mx-auto">Below are the detailed technical specifications and product quality parameters for our export-grade products.</p>
           </div>
 
           {/* === DESKTOP TABLE (hidden on mobile) === */}
@@ -74,9 +74,9 @@ export default function Services() {
             <table className="w-full text-left border-collapse">
               <thead>
                 <tr className="bg-light-gray text-secondary">
-                  <th className="p-6 font-extrabold border-b border-border-line uppercase tracking-wider text-sm">Parameter Mutu</th>
-                  <th className="p-6 font-extrabold border-b border-border-line text-center uppercase tracking-wider text-sm">Briket Batok Kelapa<br/><span className="text-xs font-medium text-primary mt-1 block">(Coconut)</span></th>
-                  <th className="p-6 font-extrabold border-b border-border-line text-center uppercase tracking-wider text-sm">Arang Kayu Keras<br/><span className="text-xs font-medium text-primary mt-1 block">(Hardwood)</span></th>
+                  <th className="p-6 font-extrabold border-b border-border-line uppercase tracking-wider text-sm">Quality Parameter</th>
+                  <th className="p-6 font-extrabold border-b border-border-line text-center uppercase tracking-wider text-sm">Coconut Shell Briquettes<br/><span className="text-xs font-medium text-primary mt-1 block">(Coconut)</span></th>
+                  <th className="p-6 font-extrabold border-b border-border-line text-center uppercase tracking-wider text-sm">Hardwood Charcoal<br/><span className="text-xs font-medium text-primary mt-1 block">(Hardwood)</span></th>
                 </tr>
               </thead>
               <motion.tbody 
@@ -90,34 +90,34 @@ export default function Services() {
                 className="text-[#555555] text-[15px]"
               >
                 <motion.tr variants={{ visible: { opacity: 1, x: 0 }, hidden: { opacity: 0, x: -20 } }} className="bg-white border-b border-border-line hover:bg-gray-50 transition-colors">
-                  <td className="p-6 font-bold text-secondary">Kadar Air (Moisture)</td>
+                  <td className="p-6 font-bold text-secondary">Moisture Content</td>
                   <td className="p-6 text-center font-medium">≤ 8%</td>
                   <td className="p-6 text-center font-medium">≤ 8%</td>
                 </motion.tr>
                 <motion.tr variants={{ visible: { opacity: 1, x: 0 }, hidden: { opacity: 0, x: -20 } }} className="bg-white border-b border-border-line hover:bg-gray-50 transition-colors">
-                  <td className="p-6 font-bold text-secondary">Kadar Abu (Ash Content)</td>
+                  <td className="p-6 font-bold text-secondary">Ash Content</td>
                   <td className="p-6 text-center font-medium">≤ 2.5% – 3%</td>
                   <td className="p-6 text-center font-medium">≤ 5%</td>
                 </motion.tr>
                 <motion.tr variants={{ visible: { opacity: 1, x: 0 }, hidden: { opacity: 0, x: -20 } }} className="bg-white border-b border-border-line hover:bg-gray-50 transition-colors">
-                  <td className="p-6 font-bold text-secondary">Karbon Terikat (Fixed Carbon)</td>
+                  <td className="p-6 font-bold text-secondary">Fixed Carbon</td>
                   <td className="p-6 text-center font-medium text-secondary">≥ 75%</td>
                   <td className="p-6 text-center font-medium text-secondary">≥ 70%</td>
                 </motion.tr>
                 <motion.tr variants={{ visible: { opacity: 1, x: 0 }, hidden: { opacity: 0, x: -20 } }} className="bg-white border-b border-border-line hover:bg-gray-50 transition-colors">
-                  <td className="p-6 font-bold text-secondary">Aroma & Asap (Sensory)</td>
-                  <td className="p-6 text-center font-medium">Bebas Bau & Asap</td>
-                  <td className="p-6 text-center font-medium">Asap & Bau Minimal</td>
+                  <td className="p-6 font-bold text-secondary">Sensory (Aroma & Smoke)</td>
+                  <td className="p-6 text-center font-medium">Odorless & Smokeless</td>
+                  <td className="p-6 text-center font-medium">Minimal Smoke & Odor</td>
                 </motion.tr>
                 <motion.tr variants={{ visible: { opacity: 1, x: 0 }, hidden: { opacity: 0, x: -20 } }} className="bg-white border-b border-border-line hover:bg-gray-50 transition-colors">
-                  <td className="p-6 font-bold text-secondary">Waktu Bakar (Burn Time)</td>
-                  <td className="p-6 text-center font-medium">2 – 3 Jam (Tinggi)</td>
-                  <td className="p-6 text-center font-medium">Tahan Lama</td>
+                  <td className="p-6 font-bold text-secondary">Burn Time</td>
+                  <td className="p-6 text-center font-medium">2 – 3 Hours (High)</td>
+                  <td className="p-6 text-center font-medium">Long-lasting</td>
                 </motion.tr>
                 <motion.tr variants={{ visible: { opacity: 1, x: 0 }, hidden: { opacity: 0, x: -20 } }} className="bg-white hover:bg-gray-50 transition-colors">
-                  <td className="p-6 font-bold text-secondary">Klasifikasi HS Code</td>
-                  <td className="p-6 text-center font-bold text-primary">4402</td>
-                  <td className="p-6 text-center font-bold text-primary">4402</td>
+                  <td className="p-6 font-bold text-secondary">HS Code Classification</td>
+                  <td className="p-6 text-center font-bold text-primary">HS Code 4402</td>
+                  <td className="p-6 text-center font-bold text-primary">HS Code 4402</td>
                 </motion.tr>
               </motion.tbody>
             </table>
@@ -132,12 +132,12 @@ export default function Services() {
             className="md:hidden divide-y divide-border-line"
           >
             {[
-              { param: 'Kadar Air (Moisture)', coconut: '≤ 8%', hardwood: '≤ 8%' },
-              { param: 'Kadar Abu (Ash Content)', coconut: '≤ 2.5% – 3%', hardwood: '≤ 5%' },
-              { param: 'Karbon Terikat (Fixed Carbon)', coconut: '≥ 75%', hardwood: '≥ 70%', highlight: true },
-              { param: 'Aroma & Asap (Sensory)', coconut: 'Bebas Bau & Asap', hardwood: 'Asap & Bau Minimal' },
-              { param: 'Waktu Bakar (Burn Time)', coconut: '2–3 Jam (Tinggi)', hardwood: 'Tahan Lama' },
-              { param: 'Klasifikasi HS Code', coconut: '4402', hardwood: '4402', isPrimary: true },
+              { param: 'Moisture Content', coconut: '≤ 8%', hardwood: '≤ 8%' },
+              { param: 'Ash Content', coconut: '≤ 2.5% – 3%', hardwood: '≤ 5%' },
+              { param: 'Fixed Carbon', coconut: '≥ 75%', hardwood: '≥ 70%', highlight: true },
+              { param: 'Sensory (Aroma & Smoke)', coconut: 'Odorless & Smokeless', hardwood: 'Minimal Smoke & Odor' },
+              { param: 'Burn Time', coconut: '2–3 Hours', hardwood: 'Long-lasting' },
+              { param: 'HS Code', coconut: '4402', hardwood: '4402', isPrimary: true },
             ].map((row, i) => (
               <motion.div
                 key={i}

@@ -4,10 +4,10 @@ import { Leaf, Ship, ShieldCheck, Anchor } from 'lucide-react';
 import { motion } from 'framer-motion';
 
 const values = [
-  { icon: Leaf, title: 'Sustainable Mission', desc: 'Menghubungkan konektivitas global melalui solusi energi berkelanjutan untuk pasar komersial dan industri.' },
-  { icon: Ship, title: 'Export Expertise', desc: 'Menguasai keahlian logistik dan manajemen ekspor untuk memenuhi standar berbagai negara tujuan.' },
-  { icon: ShieldCheck, title: 'Quality Standards', desc: 'Diproduksi mengikuti kriteria baku dan tolok ukur kualitas internasional yang ketat.' },
-  { icon: Anchor, title: 'Global Ports', desc: 'Terhubung langsung dengan rute pelayaran global dari pelabuhan muat utama Indonesia.' },
+  { icon: Leaf, title: 'Sustainable Mission', desc: 'Connecting global markets through tailored sustainable energy solutions designed specifically for international commercial and industrial needs.' },
+  { icon: Ship, title: 'Export Expertise', desc: 'Mastering extensive logistics and export management expertise to precisely satisfy the quality standards and regulatory preferences of diverse destination countries.' },
+  { icon: ShieldCheck, title: 'World-Class Quality', desc: 'Every product is manufactured strictly following established criteria and rigorous international quality benchmarks.' },
+  { icon: Anchor, title: 'Global Ports', desc: 'Bitung Port, Surabaya Port, Semarang Port, and Jakarta Port serve as primary loading ports.' },
 ];
 
 export default function About() {
@@ -34,10 +34,10 @@ export default function About() {
               Leading Premium Charcoal Manufacturer & Exporter
             </h2>
             <p className="text-lg leading-relaxed text-[#555555] mb-5">
-              PT Karya Utara Bersama adalah produsen dan eksportir terkemuka asal Indonesia yang mengandalkan kekayaan sumber daya alam nusantara untuk menghadirkan produk briket arang batok kelapa dan arang kayu keras kualitas premium skala internasional.
+              PT Karya Utara Bersama is a leading producer and exporter based in Indonesia, leveraging the rich natural resources of the archipelago to deliver premium international-grade Coconut Shell Charcoal Briquettes and Hardwood Charcoal.
             </p>
             <p className="text-base leading-relaxed text-[#555555] mb-9">
-              Berpegang teguh pada filosofi produksi berbasis kendali mutu yang ketat (Stringent Quality Control) dari tahap pemilihan bahan baku hingga pemrosesan akhir. Kami secara eksklusif menggunakan 100% batok kelapa murni tanpa campuran bahan kimia.
+              Adhering to a stringent quality control-driven production philosophy from raw material selection through to final processing. We exclusively utilize 100% pure coconut shell with zero chemical additives, as well as premium selected hardwood for our wood charcoal variants.
             </p>
 
             {/* Progress bars */}

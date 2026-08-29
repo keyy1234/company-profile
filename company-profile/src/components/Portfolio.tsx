@@ -7,41 +7,41 @@ import { motion } from 'framer-motion';
 const advantages = [
   {
     id: 1,
-    title: 'Swift Ignition',
+    title: 'Moisture Control & Swift Ignition',
     category: 'Performance',
-    desc: 'Pengendalian kadar air yang ketat di bawah 8% memastikan proses pengapian berlangsung cepat dan efisien.',
+    desc: 'Strict control of moisture content below 8% ensures quick and efficient ignition without absorbing excessive starter energy.',
     tech: ['Moisture < 8%', 'Quick Start'],
     image: '/img-swift-ignition.jpg',
   },
   {
     id: 2,
-    title: 'Ultra-Low Ash',
+    title: 'Ultra-Low Ash Residue',
     category: 'Quality',
-    desc: 'Kadar abu super rendah memastikan area pembakaran bersih dari residu dan memudahkan pembersihan.',
+    desc: 'Super-low ash content (≤ 2.5–3%) ensures the combustion chamber remains clean from ash build-up, facilitating easy cleanup and maintaining consistent heat flow.',
     tech: ['Ash ≤ 2.5-3%', 'Clean Burning'],
     image: '/img-ultra-low-ash.jpg',
   },
   {
     id: 3,
-    title: 'Thermal Efficiency',
+    title: 'Thermal Efficiency & High Energy Density',
     category: 'Performance',
-    desc: 'Kandungan Fixed Carbon tinggi memberikan intensitas panas yang stabil dengan durasi bakar 2-3 jam.',
+    desc: 'Fixed Carbon content of ≥ 75% delivers high, stable heat intensity with a burn duration of 2–3 hours, offering significant fuel cost efficiency.',
     tech: ['Carbon ≥ 75%', '2-3 Hrs Burn Time'],
     image: '/img-thermal-efficiency.jpg',
   },
   {
     id: 4,
-    title: 'Smokeless & Odorless',
+    title: 'Smokeless & Odorless Experience',
     category: 'Sensory',
-    desc: 'Kualitas sensorik murni tanpa asap dan bau, menjaga kemurnian rasa untuk penggunaan shisha maupun kuliner.',
+    desc: 'Pure sensory performance without harmful smoke or odor delivers maximum comfort for indoor shisha sessions as well as professional culinary applications.',
     tech: ['No Smoke', 'No Odor'],
     image: '/img-smokeless.jpg',
   },
   {
     id: 5,
-    title: 'Flexible Geometrics',
+    title: 'Flexible Geometric Shapes',
     category: 'Customization',
-    desc: 'Hadir dalam variasi bentuk populer seperti Cube, Hexagonal, dan Finger, serta melayani ukuran kustom.',
+    desc: 'Products are available in popular geometric shapes including Cube, Hexagonal, and Finger (Cylindrical). Custom sizes and dimensions are also available based on target market preferences.',
     tech: ['Cube', 'Hexagonal', 'Finger'],
     image: '/img-geometrics.jpg',
   },
@@ -49,7 +49,7 @@ const advantages = [
     id: 6,
     title: 'Supply Chain Resiliency',
     category: 'Logistics',
-    desc: 'Terhubung dari pelabuhan muat utama (Bitung, Surabaya, Semarang, Jakarta) ke rute pelayaran global.',
+    desc: 'Directly linked from primary loading ports (Bitung, Surabaya, Semarang, Jakarta) to global shipping lanes.',
     tech: ['Direct Export', 'Global Gateway'],
     image: '/img-supply-chain.jpg',
   },
@@ -79,7 +79,7 @@ export default function Advantages() {
             Our Key Advantages
           </h2>
           <p className="text-lg leading-relaxed text-[#555555] max-w-[540px] mx-auto">
-            Keunggulan sensorik, efisiensi panas tinggi, dan ketahanan rantai pasok global.
+            Sensory advantages, high thermal efficiency, and global supply chain resiliency.
           </p>
         </motion.div>
 
